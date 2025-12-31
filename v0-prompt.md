@@ -32,7 +32,7 @@ Create a modern, feature-rich blog template using Next.js 15 (App Router) and Ta
 - Author card with avatar and social links
 - Tags display
 - Publication and last modified dates
-- Image optimization
+- Image optimization (for images within blog content only, NOT featured images)
 - GitHub-style alerts/callouts
 - Math equation support (KaTeX style)
 - Comments section (Giscus/GitHub discussions style)
@@ -40,12 +40,14 @@ Create a modern, feature-rich blog template using Next.js 15 (App Router) and Ta
 - Related posts suggestions
 
 ### Blog Post List
-Each post card should show:
-- Title (large, bold)
-- Date and reading time
-- Summary/excerpt
-- Tags as pills
-- "Read more" link with arrow
+Each post card should show (NO IMAGES):
+- Date (left column on desktop)
+- Title (large, bold, clickable)
+- Tags as pills below title
+- Summary/excerpt text
+- "Read more →" link with arrow
+
+**IMPORTANT: No featured images, no thumbnails, no hero images for blog posts - text only!**
 
 ### Search
 - Command palette overlay (⌘K trigger)
@@ -108,7 +110,8 @@ Each post card should show:
 ```
 ┌─────────────────────┐
 │                     │
-│   [Image/Icon]      │
+│   [Placeholder or   │
+│    simple icon]     │
 │                     │
 ├─────────────────────┤
 │ Project Title       │
@@ -119,6 +122,7 @@ Each post card should show:
 │ Link →              │
 └─────────────────────┘
 ```
+Note: Projects can have images/icons, but blog posts should NOT have featured images.
 
 ### Technical Requirements
 - Next.js 15 App Router
